@@ -23,9 +23,7 @@ PRODUCT_PACKAGES := \
     libfwdlockengine \
     WAPPushManager
 
-PRODUCT_PACKAGES += \
-    LiveWallpapersPicker \
-    PhotoTable
+# Debloated LiveWallpapersPicker & PhotoTable
 
 # Bluetooth:
 #   audio.a2dp.default is a system module. Generic system image includes
